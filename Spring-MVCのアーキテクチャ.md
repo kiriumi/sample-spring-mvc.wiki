@@ -2,13 +2,13 @@
 ![request lifecycle](https://terasolunaorg.github.io/guideline/public_review/_images/RequestLifecycle.png)
 
 ## 処理の流れ
-①リクエストがくる
-①～④リクエストのURLに対応するControllerを実行する
-⑤
+①リクエストがくる<br/>
+①～④リクエストのURLに対応するControllerを実行する<br/>
+⑤<br/>
 - Controllerからビジネスロジックを実行する
 - Modelに画面に表示する内容を設定する
 - 戻り値で画面に表示するViewを指定する
-⑥～⑦Controllerの戻り値に対応するViewを表示する
+⑥～⑦Controllerの戻り値に対応するViewを表示する<br/>
 ※HandlerとControllerは、同じモノ
 
 # コンポーネント
