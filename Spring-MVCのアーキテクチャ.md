@@ -1,8 +1,7 @@
-# アーキテクチャ
-## フロントコントローラーパターン
+# フロントコントローラーパターン
 ![request lifecycle](https://terasolunaorg.github.io/guideline/public_review/_images/RequestLifecycle.png)
 
-### 処理の流れ
+## 処理の流れ
 ①リクエストがくる
 ①～④リクエストのURLに対応するControllerを実行する
 ⑤
@@ -13,34 +12,34 @@
 ※HandlerとControllerは、同じモノ
 
 # コンポーネント
-## DispatcherServlet
+# DispatcherServlet
 処理の流れを制御する司令塔
 - リクエストを受け付ける
 - URLに対応するControllerを実行する
 - Controllerの戻り値に対応する画面（View）を作成する
 - リクエストを返す
 
-## HandlerMapping
+# HandlerMapping
 リクエストに対応するControllerを選択する
 ※呼び出すクラスを選択する
 
-## HandlerAdapter
+# HandlerAdapter
 Controllerのメソッドを呼び出す
 ※HandlerMappingが選択したクラスのメソッドを呼び出す
 
-## ViewResolver
+# ViewResolver
 Controllerが返却したView名を基に、使用するViewを選択する
 
-## DIコンテナとの連携
+# DIコンテナとの連携
 アプリケーションコンテキストの構成
 
-## 2種類のアプリケーションコンテキスト
-### Webアプリケーション用（親）
+# 2種類のアプリケーションコンテキスト
+## Webアプリケーション用（親）
 - Webアプリケーション全体で１つ
 - SpringMVCに依存しないコンポーネントのBeanを登録
 - ContextLoaderListenerにより生成／削除される
 
-### DispatcherServlet用（子）
+## DispatcherServlet用（子）
 - DispatcherServletのインスタンスごと
 - SpringMVCに依存するコンポーネントのBeanを登録
     - Controller，Serviceなど
